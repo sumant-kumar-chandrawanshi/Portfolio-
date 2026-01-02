@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title th:text="'Sumant\'s Portfolio'">Sumant's Portfolio</title>
+    <!-- add css link  thymeleaf -->
+    <link rel="stylesheet" th:href="@{/css/index.css}">
+</head>
+<body>
+<header>
+    <nav>
+        <a th:href="@{/}">Home</a>
+        <a th:href="@{/about}">About</a>
+        <a th:href="@{/projects}">Projects</a>
+    </nav>
+    <h1>Welcome to My Portfolio</h1>
+    
+</header>
+<section>
+    <h2>Hi, I'm Sumant Kumar Chandrawanshi</h2>
+    <p>full-stack developer and creative educator passionate about storytelling and scalable web apps.</p>
+</section>
+</body>
+</html>

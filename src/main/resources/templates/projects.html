@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Projects</title>
+    <!-- <link rel="stylesheet" href="/css/style.css"> -->
+      <link rel="stylesheet" th:href="@{/css/index.css}">
+</head>
+<body>
+<header>
+   
+    <nav>
+        <a th:href="@{/}">Home</a>
+        <a th:href="@{/about}">About</a>
+        <a th:href="@{/projects}">Projects</a>
+    </nav>
+</header>
+ <h1>My Projects</h1>
+<section>
+    <ul>
+        <li><strong>Portfolio Website</strong> – Spring Boot + Thymeleaf</li>
+        <li><strong>Student Portal</strong> – Django + React</li>
+        <li><strong>Compiler Visualizer</strong> – Java + ANTLR</li>
+    </ul>
+</section>
+</body>
+</html>

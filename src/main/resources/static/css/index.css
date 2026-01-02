@@ -1,0 +1,27 @@
+/*Style of index.html */
+/* body */
+body{
+    padding: 0;
+    margin: 0;
+    background-color: rgb(153, 188, 219);
+}
+
+/* style of  nav*/
+nav{
+    padding: 10px;
+    margin-top: 0;
+    height: 40px;
+    background-color: rgb(19, 37, 48);
+    display: flex;
+    align-items: center;
+    justify-items: center;
+    justify-content: space-around;
+    position: relative;
+    width: 100%;
+    /* color: white; */
+}
+nav a{
+    color: white;
+    text-decoration: none;
+    font-weight: 800;
+}
